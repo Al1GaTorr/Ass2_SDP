@@ -1,3 +1,6 @@
+package GUI;
+import Logistics.*;
+
 public class EconomCarPartsFactory implements CarPartsFactory {
     @Override
     public Engine createEngine() {
@@ -5,6 +8,6 @@ public class EconomCarPartsFactory implements CarPartsFactory {
     }
     @Override
     public Tire createTire() {
-        return new SportTire();
+        return new EconomTire();
     }
 }

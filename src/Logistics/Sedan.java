@@ -1,4 +1,6 @@
-public class Sedan implements Car{
+package Logistics;
+
+public class Sedan implements Car {
     @Override
     public void drive() {
         System.out.println("Driving a sedan");

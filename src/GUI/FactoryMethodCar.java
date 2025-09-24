@@ -1,3 +1,7 @@
+package GUI;
+
+import Logistics.Car;
+
 public class FactoryMethodCar {
     public static void main(String[] args) {
         CarFactory sedanFactory = new SedanFactory();
